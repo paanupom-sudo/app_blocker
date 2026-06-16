@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_description">This service is strictly used to monitor app usage time and block access when your daily limit is exceeded. No personal data is collected or shared.</string>
+    <string name="device_admin_description">Activating this prevents the App Blocker from being forcefully closed or uninstalled easily, ensuring strict mode is maintained.</string>
+</resources>
